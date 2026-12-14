@@ -1,0 +1,1 @@
+# Rashidov-Jamshid-informatika-bsb-2
